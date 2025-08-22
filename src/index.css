@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 🌍 Global styles (optional) */
+body {
+  @apply bg-gray-100 text-gray-900 font-sans;
+}
+
+/* Smooth transitions for modal & hover */
+img {
+  @apply transition duration-300 ease-in-out;
+}
+
+/* Optional: custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-gray-200;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-gray-400 rounded;
+}
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-gray-600;
+}
